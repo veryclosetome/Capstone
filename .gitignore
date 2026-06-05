@@ -1,0 +1,40 @@
+# Python virtual environment
+.venv_tf/
+venv/
+.venv/
+env/
+ENV/
+bin/
+lib/
+include/
+
+# Node dependencies
+node_modules/
+
+# Frontend build outputs
+dist/
+frontend-vite/dist/
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local prediction data history
+data/predictions.json
+
+# IDE settings
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db

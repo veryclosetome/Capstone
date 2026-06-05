@@ -1,0 +1,17 @@
+{
+  "mean": [
+    15.026289546381316,
+    84.71802489968766,
+    5.984282571467989
+  ],
+  "scale": [
+    6.897935509603913,
+    9.42002328558309,
+    1.9570099829205907
+  ],
+  "feature_names": [
+    "weekly_self_study_hours",
+    "attendance_percentage",
+    "class_participation"
+  ]
+}
