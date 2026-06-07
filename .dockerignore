@@ -1,0 +1,13 @@
+.venv_tf/
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+node_modules/
+frontend-vite/node_modules/
+.git/
+.gitignore
+data/predictions.json
+notebooks/
+dashboard/

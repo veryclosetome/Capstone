@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: student-grade-predictor
+    env: docker
+    region: singapore # Opsional, pilih yang terdekat
+    plan: free # Anda bisa menggunakan plan gratis atau berbayar
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: PORT
+        value: "8000"
